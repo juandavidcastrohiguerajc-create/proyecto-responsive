@@ -1,0 +1,29 @@
+    /* Estilo base (para móviles - Mobile First) */
+    .contenedor {
+      display: flex;
+      flex-direction: column; /* Una columna */
+      gap: 10px;
+    }
+
+    .caja {
+      background: #3498db;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      border-radius: 8px;
+    }
+
+    /* Para tablets (mínimo 600px de ancho) */
+    @media (min-width: 600px) {
+      .contenedor {
+        display: grid;
+        grid-template-columns: 1fr 1fr; /* 2 columnas */
+      }
+    }
+
+    /* Para PC (mínimo 1024px de ancho) */
+    @media (min-width: 1024px) {
+      .contenedor {
+        grid-template-columns: 1fr 1fr 1fr; /* 3 columnas */
+      }
+    }
